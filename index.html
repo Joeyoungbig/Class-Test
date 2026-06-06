@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Cinzel:wght@400;500;700&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Joeyoung — Royal Portfolio &copy; 2026</title>
+  </head>
+  <body>
+
+    <!-- ═══ HEADER & NAV ═══ -->
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a href="#" class="logo" aria-label="Joeyoung — Home">
+          <span class="logo-crown" aria-hidden="true">♛</span>
+          <span class="logo-text">Joeyoung</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Toggle navigation"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" role="navigation" aria-label="Main navigation">
+          <ul class="nav-list" role="list">
+            <li><a href="#" class="nav-link active" aria-current="page">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#passions" class="nav-link">Passions</a></li>
+            <li><a href="#support" class="nav-link nav-cta">Support</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ═══ HERO ═══ -->
+      <section class="hero" aria-labelledby="heroHeading">
+        <div class="hero-bg-pattern" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--1" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--2" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="hero-eyebrow">Welcome to the realm of</p>
+          <h1 id="heroHeading" class="hero-title">
+            <span class="hero-title__main">Joeyoung</span>
+            <span class="hero-title__sub">Creative &amp; Curious</span>
+          </h1>
+          <p class="hero-tagline">
+            Food lover. Music soul. UX craftsman. <br />
+            Where art meets function, and beauty meets purpose.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn--gold">Explore My World</a>
+            <a href="#passions" class="btn btn--ghost">My Passions</a>
+          </div>
+        </div>
+
+        <div class="hero-scroll-indicator" aria-hidden="true">
+          <span class="scroll-line"></span>
+          <span class="scroll-text">Scroll</span>
+        </div>
+      </section>
+
+      <!-- ═══ ABOUT ═══ -->
+      <section class="about section" id="about" aria-labelledby="aboutHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">The Story</span>
+            <h2 id="aboutHeading" class="section-title">About Joeyoung</h2>
+            <div class="title-ornament" aria-hidden="true">
+              <span></span><span class="diamond">◆</span><span></span>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-portrait">
+              <div class="portrait-frame" aria-hidden="true">
+                <div class="portrait-initials">JY</div>
+                <div class="portrait-rings">
+                  <span class="ring ring--1"></span>
+                  <span class="ring ring--2"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-content">
+              <p class="about-intro">
+                A renaissance spirit living at the crossroads of <em>taste</em>,
+                <em>sound</em>, and <em>digital craft</em>. Joeyoung brings warmth,
+                precision, and a pinch of rebellion to everything created.
+              </p>
+
+              <div class="quote-block" role="blockquote">
+                <span class="quote-mark" aria-hidden="true">"</span>
+                <p>Design is not just what it looks like and feels like. Design is how it works — and how it <em>makes you feel</em>.</p>
+              </div>
+
+              <dl class="about-facts">
+                <div class="fact-item">
+                  <dt>Alias</dt>
+                  <dd>Chesel</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Focus</dt>
+                  <dd>UX Development</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Era</dt>
+                  <dd>Class of 3MTT 2026</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ PASSIONS ═══ -->
+      <section class="passions section" id="passions" aria-labelledby="passionsHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">What Drives Me</span>
+            <h2 id="passionsHeading" class="section-title">My Passions</h2>
+            <div class="title-ornament" aria-hidden="true">
+              <span></span><span class="diamond">◆</span><span></span>
+            </div>
+          </div>
+
+          <ul class="passions-grid" role="list" aria-label="List of passions">
+            <li class="passion-card" tabindex="0">
+              <div class="passion-icon" aria-hidden="true">🍽</div>
+              <h3 class="passion-title">Food</h3>
+              <p class="passion-desc">
+                Every meal is a story — an adventure of flavour, culture, and connection.
+                Great food is art you can taste.
+              </p>
+              <span class="passion-number" aria-hidden="true">01</span>
+            </li>
+
+            <li class="passion-card" tabindex="0">
+              <div class="passion-icon" aria-hidden="true">🎵</div>
+              <h3 class="passion-title">Music</h3>
+              <p class="passion-desc">
+                Rhythm is the heartbeat of creativity. Music shapes mood, tells truth,
+                and transcends language.
+              </p>
+              <span class="passion-number" aria-hidden="true">02</span>
+            </li>
+
+            <li class="passion-card passion-card--featured" tabindex="0">
+              <div class="passion-icon" aria-hidden="true">✦</div>
+              <h3 class="passion-title">UX Dev</h3>
+              <p class="passion-desc">
+                Where empathy meets engineering. Building experiences that are
+                beautiful, accessible, and deeply human.
+              </p>
+              <span class="passion-number" aria-hidden="true">03</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ═══ MILESTONES ═══ -->
+      <section class="milestones section" id="milestones" aria-labelledby="milestonesHeading">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">The Journey</span>
+            <h2 id="milestonesHeading" class="section-title">Milestones</h2>
+            <div class="title-ornament" aria-hidden="true">
+              <span></span><span class="diamond">◆</span><span></span>
+            </div>
+          </div>
+
+          <ol class="timeline" aria-label="Personal milestones">
+            <li class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true">
+                <span class="timeline-dot"></span>
+              </div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Became Chesel</h3>
+                <p class="timeline-desc">
+                  An identity forged through creativity, resilience, and the relentless
+                  pursuit of excellence.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true">
+                <span class="timeline-dot"></span>
+              </div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Conquered 3MTT</h3>
+                <p class="timeline-desc">
+                  Mastered HTML, CSS, and the fundamentals of modern frontend development
+                  through the 3MTT programme.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-crown" aria-hidden="true">♛</div>
+        <p class="footer-name">Joeyoung</p>
+        <p class="footer-tagline">Crafting with purpose. Living with passion.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#">Home</a>
+          <a href="#about">About</a>
+          <a href="#passions">Passions</a>
+          <a href="#support">Support</a>
+        </nav>
+        <p class="footer-copy">Built by Joeyoung &copy; 2026 &nbsp;·&nbsp; All rights reserved</p>
+      </div>
+    </footer>
+
+    <script>
+      /* ── Mobile nav toggle ── */
+      const toggle = document.getElementById('navToggle');
+      const nav    = document.getElementById('mainNav');
+
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        nav.classList.toggle('is-open', !open);
+      });
+
+      /* ── Sticky header shadow on scroll ── */
+      const header = document.querySelector('.site-header');
+      const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      /* ── Scroll-reveal animation ── */
+      const revealEls = document.querySelectorAll('.passion-card, .timeline-item, .about-grid, .quote-block');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); } });
+        }, { threshold: 0.15 });
+        revealEls.forEach(el => { el.classList.add('will-reveal'); io.observe(el); });
+      } else {
+        revealEls.forEach(el => el.classList.add('revealed'));
+      }
+
+      /* ── Smooth anchor scroll ── */
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const target = document.querySelector(a.getAttribute('href'));
+          if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+        });
+      });
+    </script>
+  </body>
+</html>
